@@ -1,0 +1,349 @@
+/* ريسيت وتظبيط الخطوط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+:root{
+    --maincolor:#c59d5f ;
+}
+body {
+    background-color: #0b0b0b; /* الخلفية الغامقة الأساسية */
+    color: #ffffff;
+}
+
+/* --- تنسيق الهيدر --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: rgba(11, 11, 11, 0.95); /* شفاف سنة بسيطة */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    color: #c59d5f; /* اللون الذهبي */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #a5a5a5;
+    margin: 0 15px;
+    font-size: 15px;
+    transition:  0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #c59d5f; /* ينور ذهبي لما تقف عليه */
+}
+
+.btn-book {
+    background-color: #c59d5f;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition:  0.3s;
+}
+
+.btn-book:hover {
+    background-color: #b0884b;
+}
+
+/* --- تنسيق سيكشن الليندينج (Hero) --- */
+/* --- تنسيق سيكشن الليندينج (Hero) بعد إضافة الصورة الجديدة --- */
+.hero-section {
+    height: 100vh;
+    /* استدعاء الصورة الجديدة مع عمل طبقة شفافة غامقة (Overlay) */
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.85) 30%, rgba(0, 0, 0, 0.3) 100%), url(photos/landing.png);
+    background-repeat: no-repeat;
+    background-position: center ;
+    background-size: cover; /* عشان الصورة تفرش وتملى الشاشة كلها مهما كان حجمها */
+    
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    padding-top: 80px; /* المسافة عشان ما تدخلش تحت الهيدر الثابت */
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.sub-title {
+    color: #c59d5f;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* النقطة الصغيرة اللي قبل الجملة الترحيبية */
+.sub-title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background-color: #c59d5f;
+    border-radius: 50%;
+}
+
+.main-title {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #b5b5b5;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.btn-explore {
+    background-color: transparent;
+    color: #c59d5f;
+    border: 1px solid #c59d5f;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-explore:hover {
+    background-color: #c59d5f;
+    color: #0b0b0b;
+}
+
+.arrow {
+    font-size: 18px;
+}
+.about-section {
+ 
+    
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    padding-top: 80px; /* المسافة عشان ما تدخلش تحت الهيدر الثابت */
+}
+
+.about-content {
+    max-width: 550px;
+}
+
+.sub-title {
+    color: #c59d5f;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* النقطة الصغيرة اللي قبل الجملة الترحيبية */
+.sub-title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background-color: #c59d5f;
+    border-radius: 50%;
+}
+
+.about-main-title {
+    font-size: 50px;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #b5b5b5;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+/* خلفية السيكشن نفسه */
+.about-section {
+    background-color: #0b0b0b;
+    padding: 100px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+/* الجزء الشمال اللي فيه الكلام والوصف الرئيسي */
+.about-left {
+    flex: 1;
+}
+
+.about-left .sub-title {
+    color: #c59d5f;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.about-left h2 {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-left .main-p {
+    color: #a5a5a5;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* خط اليد للإمضاء */
+.signature {
+    font-family: 'Caveat', cursive; /* خط كيرسيف زي المكتوب */
+    color: #c59d5f;
+    font-size: 28px;
+}
+
+/* الجزء اليمين اللي شايل الـ 3 كروت جنب بعض */
+.about-right-cards {
+    flex: 1.2;
+    display: flex;
+    gap: 20px;
+}
+
+/* تنسيق كارت Expert Chefs وأخواته */
+.feature-card {
+    background-color: #121212; /* اللون الغامق بتاع الكارت */
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 4px;
+    flex: 1;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px); /* حركة خفيفة للشياكة لما تقف عليه */
+}
+
+.feature-card h3 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+.feature-card .card-icon{
+    font-size: 40px;
+    color: var(--maincolor);
+}
+
+.feature-card p {
+    color: #777777; /* اللون الرمادي الهادي للباراجراف جوه الكارت */
+    font-size: 13px;
+    line-height: 1.6;
+}
+/* ==========================================================================
+   أكواد الريسبونسف (Responsive Design)
+   ========================================================================== */
+
+/* --- شاشات التابلت والأجهزة المتوسطة (أقل من 992 بكسل) --- */
+@media (max-width: 992px) {
+    .navbar {
+        padding: 20px 5%; /* تقليل المسافات الجانبية للـ Navbar */
+    }
+
+    .about-section {
+        flex-direction: column; /* تحويل التوزيع من أفقي لرأسي (تحت بعض) */
+        text-align: center;
+        gap: 40px;
+        padding: 60px 5%;
+    }
+
+    .about-left .sub-title::before {
+        left: 50%; /* توسيط النقطة الذهبية فوق العنوان */
+        transform: translate(-50%, -50%);
+    }
+
+    .about-right-cards {
+        width: 100%;
+        flex-direction: column; /* الكروت تنزل تحت بعضها */
+        gap: 20px;
+    }
+}
+
+/* --- شاشات الموبايل (أقل من 600 بكسل) --- */
+@media (max-width: 600px) {
+    /* تظبيط الهيدر */
+    .nav-links {
+        display: none; /* بنخفي القائمة العادية على الموبايل (لو هتعمل منيو بتتفتح) */
+    }
+    
+    .navbar {
+        justify-content: space-between;
+    }
+
+    /* تظبيط سيكشن الهيرو (الليندينج) */
+    .hero-section {
+        padding-left: 5%;
+        padding-right: 5%;
+        justify-content: center; /* توسيط المحتوى على الموبايل */
+        background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('landing.png') no-repeat center center/cover; /* تغميق الخلفية كلها عشان الكلام يبان في النص */
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .main-title {
+        font-size: 42px; /* تصغير حجم العنوان الكبير عشان ميعملش Scroll أفقي */
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .btn-explore {
+        margin: 0 auto; /* توسيط زرار Explore */
+    }
+
+    /* تظبيط سيكشن About Us */
+    .about-left h2 {
+        font-size: 30px; /* تصغير العنوان الرئيسي شوية */
+    }
+    
+    .feature-card {
+        padding: 30px 15px; /* تقليل البادينج الداخلي للكروت */
+    }
+}
+
